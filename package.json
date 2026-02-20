@@ -1,0 +1,25 @@
+{
+  "name": "performance-ledger",
+  "version": "0.1.0",
+  "description": "Version-controlled ledger bridging writing and performance metadata",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "deploy:agents": "tsx scripts/deploy-agents.ts",
+    "test:system": "tsx scripts/test-system.ts"
+  },
+  "dependencies": {
+    "@aws-sdk/client-bedrock-agent": "^3.0.0",
+    "@aws-sdk/client-bedrock-runtime": "^3.0.0",
+    "dotenv": "^16.0.0",
+    "mongodb": "^6.0.0",
+    "zod": "^3.22.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.3.0"
+  }
+}

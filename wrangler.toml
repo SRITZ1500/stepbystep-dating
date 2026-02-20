@@ -1,0 +1,23 @@
+# Cloudflare Workers configuration for Performance Ledger System
+
+name = "performance-ledger-worker"
+main = "cloudflare-worker.js"
+compatibility_date = "2024-01-01"
+
+# KV Namespace for encrypted backups
+[[kv_namespaces]]
+binding = "PERFORMANCE_LEDGER_KV"
+id = "your_kv_namespace_id"
+
+# R2 Bucket for encrypted archives
+[[r2_buckets]]
+binding = "PERFORMANCE_LEDGER_R2"
+bucket_name = "performance-ledger-backup"
+
+# Environment variables (use wrangler secret for sensitive values)
+[vars]
+ENVIRONMENT = "production"
+
+# Secrets (set with: wrangler secret put TUNNEL_SECRET)
+# - TUNNEL_SECRET
+# - ENCRYPTION_KEY (optional, for edge decryption)
