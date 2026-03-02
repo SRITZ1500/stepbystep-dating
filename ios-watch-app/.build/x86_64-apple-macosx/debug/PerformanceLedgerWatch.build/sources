@@ -1,0 +1,8 @@
+'/Users/fishkaa/STEPBYSTEP3/ios-watch-app/PerformanceLedgerWatch Watch App/Models/AppConfiguration.swift'
+'/Users/fishkaa/STEPBYSTEP3/ios-watch-app/PerformanceLedgerWatch Watch App/Models/BiometricSnapshot.swift'
+'/Users/fishkaa/STEPBYSTEP3/ios-watch-app/PerformanceLedgerWatch Watch App/Models/LocationSnapshot.swift'
+'/Users/fishkaa/STEPBYSTEP3/ios-watch-app/PerformanceLedgerWatch Watch App/Models/PromptScreen.swift'
+'/Users/fishkaa/STEPBYSTEP3/ios-watch-app/PerformanceLedgerWatch Watch App/Models/TelemetryHeartbeat.swift'
+'/Users/fishkaa/STEPBYSTEP3/ios-watch-app/PerformanceLedgerWatch Watch App/Services/AudioCaptureService.swift'
+'/Users/fishkaa/STEPBYSTEP3/ios-watch-app/PerformanceLedgerWatch Watch App/Services/BiometricService.swift'
+'/Users/fishkaa/STEPBYSTEP3/ios-watch-app/PerformanceLedgerWatch Watch App/Services/LocationService.swift'

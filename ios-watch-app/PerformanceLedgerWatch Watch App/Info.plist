@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDisplayName</key>
+	<string>StepByStep Dating</string>
+	<key>CFBundleName</key>
+	<string>StepByStep Dating</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>StepByStep Dating captures audio responses to create your authentic profile</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>StepByStep Dating uses your location to add context to your profile moments</string>
+	<key>NSHealthShareUsageDescription</key>
+	<string>StepByStep Dating monitors your heart rate to capture genuine emotional responses</string>
+	<key>NSHealthUpdateUsageDescription</key>
+	<string>StepByStep Dating saves your workout data to Apple Health</string>
+	<key>WKWatchOnly</key>
+	<true/>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationPortraitUpsideDown</string>
+	</array>
+</dict>
+</plist>

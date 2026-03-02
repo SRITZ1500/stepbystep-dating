@@ -1,0 +1,3 @@
+module PerformanceLedgerWatch {
+    header "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/PerformanceLedgerWatch.build/include/PerformanceLedgerWatch-Swift.h"
+}

@@ -1,0 +1,61 @@
+{
+  "": {
+    "swift-dependencies": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/PerformanceLedgerWatch.build/master.swiftdeps"
+  },
+  "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/PerformanceLedgerWatch Watch App/Models/AppConfiguration.swift": {
+    "dependencies": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/PerformanceLedgerWatch.build/AppConfiguration.d",
+    "object": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/PerformanceLedgerWatch.build/AppConfiguration.swift.o",
+    "swiftmodule": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/PerformanceLedgerWatch.build/AppConfiguration~partial.swiftmodule",
+    "swift-dependencies": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/PerformanceLedgerWatch.build/AppConfiguration.swiftdeps",
+    "diagnostics": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/PerformanceLedgerWatch.build/AppConfiguration.dia"
+  },
+  "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/PerformanceLedgerWatch Watch App/Models/BiometricSnapshot.swift": {
+    "dependencies": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/PerformanceLedgerWatch.build/BiometricSnapshot.d",
+    "object": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/PerformanceLedgerWatch.build/BiometricSnapshot.swift.o",
+    "swiftmodule": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/PerformanceLedgerWatch.build/BiometricSnapshot~partial.swiftmodule",
+    "swift-dependencies": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/PerformanceLedgerWatch.build/BiometricSnapshot.swiftdeps",
+    "diagnostics": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/PerformanceLedgerWatch.build/BiometricSnapshot.dia"
+  },
+  "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/PerformanceLedgerWatch Watch App/Models/LocationSnapshot.swift": {
+    "dependencies": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/PerformanceLedgerWatch.build/LocationSnapshot.d",
+    "object": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/PerformanceLedgerWatch.build/LocationSnapshot.swift.o",
+    "swiftmodule": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/PerformanceLedgerWatch.build/LocationSnapshot~partial.swiftmodule",
+    "swift-dependencies": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/PerformanceLedgerWatch.build/LocationSnapshot.swiftdeps",
+    "diagnostics": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/PerformanceLedgerWatch.build/LocationSnapshot.dia"
+  },
+  "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/PerformanceLedgerWatch Watch App/Models/PromptScreen.swift": {
+    "dependencies": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/PerformanceLedgerWatch.build/PromptScreen.d",
+    "object": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/PerformanceLedgerWatch.build/PromptScreen.swift.o",
+    "swiftmodule": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/PerformanceLedgerWatch.build/PromptScreen~partial.swiftmodule",
+    "swift-dependencies": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/PerformanceLedgerWatch.build/PromptScreen.swiftdeps",
+    "diagnostics": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/PerformanceLedgerWatch.build/PromptScreen.dia"
+  },
+  "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/PerformanceLedgerWatch Watch App/Models/TelemetryHeartbeat.swift": {
+    "dependencies": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/PerformanceLedgerWatch.build/TelemetryHeartbeat.d",
+    "object": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/PerformanceLedgerWatch.build/TelemetryHeartbeat.swift.o",
+    "swiftmodule": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/PerformanceLedgerWatch.build/TelemetryHeartbeat~partial.swiftmodule",
+    "swift-dependencies": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/PerformanceLedgerWatch.build/TelemetryHeartbeat.swiftdeps",
+    "diagnostics": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/PerformanceLedgerWatch.build/TelemetryHeartbeat.dia"
+  },
+  "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/PerformanceLedgerWatch Watch App/Services/AudioCaptureService.swift": {
+    "dependencies": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/PerformanceLedgerWatch.build/AudioCaptureService.d",
+    "object": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/PerformanceLedgerWatch.build/AudioCaptureService.swift.o",
+    "swiftmodule": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/PerformanceLedgerWatch.build/AudioCaptureService~partial.swiftmodule",
+    "swift-dependencies": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/PerformanceLedgerWatch.build/AudioCaptureService.swiftdeps",
+    "diagnostics": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/PerformanceLedgerWatch.build/AudioCaptureService.dia"
+  },
+  "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/PerformanceLedgerWatch Watch App/Services/BiometricService.swift": {
+    "dependencies": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/PerformanceLedgerWatch.build/BiometricService.d",
+    "object": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/PerformanceLedgerWatch.build/BiometricService.swift.o",
+    "swiftmodule": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/PerformanceLedgerWatch.build/BiometricService~partial.swiftmodule",
+    "swift-dependencies": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/PerformanceLedgerWatch.build/BiometricService.swiftdeps",
+    "diagnostics": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/PerformanceLedgerWatch.build/BiometricService.dia"
+  },
+  "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/PerformanceLedgerWatch Watch App/Services/LocationService.swift": {
+    "dependencies": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/PerformanceLedgerWatch.build/LocationService.d",
+    "object": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/PerformanceLedgerWatch.build/LocationService.swift.o",
+    "swiftmodule": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/PerformanceLedgerWatch.build/LocationService~partial.swiftmodule",
+    "swift-dependencies": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/PerformanceLedgerWatch.build/LocationService.swiftdeps",
+    "diagnostics": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/PerformanceLedgerWatch.build/LocationService.dia"
+  }
+}

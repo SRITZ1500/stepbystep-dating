@@ -1,0 +1,12 @@
+{
+  "": {
+    "swift-dependencies": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/PerformanceLedgerWatchPackageTests.build/master.swiftdeps"
+  },
+  "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/PerformanceLedgerWatchPackageTests.derived/runner.swift": {
+    "dependencies": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/PerformanceLedgerWatchPackageTests.build/runner.d",
+    "object": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/PerformanceLedgerWatchPackageTests.build/runner.swift.o",
+    "swiftmodule": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/PerformanceLedgerWatchPackageTests.build/runner~partial.swiftmodule",
+    "swift-dependencies": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/PerformanceLedgerWatchPackageTests.build/runner.swiftdeps",
+    "diagnostics": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/PerformanceLedgerWatchPackageTests.build/runner.dia"
+  }
+}

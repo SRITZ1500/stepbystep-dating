@@ -1,0 +1,117 @@
+{
+  "": {
+    "swift-dependencies": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/master.swiftdeps"
+  },
+  "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/PerformanceLedgerWatch Watch App/Tests/AudioCaptureServicePropertyTests.swift": {
+    "dependencies": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/AudioCaptureServicePropertyTests.d",
+    "object": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/AudioCaptureServicePropertyTests.swift.o",
+    "swiftmodule": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/AudioCaptureServicePropertyTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/AudioCaptureServicePropertyTests.swiftdeps",
+    "diagnostics": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/AudioCaptureServicePropertyTests.dia"
+  },
+  "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/PerformanceLedgerWatch Watch App/Tests/AudioCaptureServiceTests.swift": {
+    "dependencies": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/AudioCaptureServiceTests.d",
+    "object": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/AudioCaptureServiceTests.swift.o",
+    "swiftmodule": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/AudioCaptureServiceTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/AudioCaptureServiceTests.swiftdeps",
+    "diagnostics": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/AudioCaptureServiceTests.dia"
+  },
+  "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/PerformanceLedgerWatch Watch App/Tests/BiometricServicePropertyTests.swift": {
+    "dependencies": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/BiometricServicePropertyTests.d",
+    "object": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/BiometricServicePropertyTests.swift.o",
+    "swiftmodule": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/BiometricServicePropertyTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/BiometricServicePropertyTests.swiftdeps",
+    "diagnostics": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/BiometricServicePropertyTests.dia"
+  },
+  "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/PerformanceLedgerWatch Watch App/Tests/BiometricSnapshotTests.swift": {
+    "dependencies": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/BiometricSnapshotTests.d",
+    "object": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/BiometricSnapshotTests.swift.o",
+    "swiftmodule": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/BiometricSnapshotTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/BiometricSnapshotTests.swiftdeps",
+    "diagnostics": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/BiometricSnapshotTests.dia"
+  },
+  "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/PerformanceLedgerWatch Watch App/Tests/CompletionTrackingTests.swift": {
+    "dependencies": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/CompletionTrackingTests.d",
+    "object": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/CompletionTrackingTests.swift.o",
+    "swiftmodule": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/CompletionTrackingTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/CompletionTrackingTests.swiftdeps",
+    "diagnostics": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/CompletionTrackingTests.dia"
+  },
+  "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/PerformanceLedgerWatch Watch App/Tests/DataModelPropertyTests.swift": {
+    "dependencies": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/DataModelPropertyTests.d",
+    "object": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/DataModelPropertyTests.swift.o",
+    "swiftmodule": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/DataModelPropertyTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/DataModelPropertyTests.swiftdeps",
+    "diagnostics": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/DataModelPropertyTests.dia"
+  },
+  "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/PerformanceLedgerWatch Watch App/Tests/IntegrationTests.swift": {
+    "dependencies": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/IntegrationTests.d",
+    "object": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/IntegrationTests.swift.o",
+    "swiftmodule": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/IntegrationTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/IntegrationTests.swiftdeps",
+    "diagnostics": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/IntegrationTests.dia"
+  },
+  "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/PerformanceLedgerWatch Watch App/Tests/LocationServicePropertyTests.swift": {
+    "dependencies": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/LocationServicePropertyTests.d",
+    "object": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/LocationServicePropertyTests.swift.o",
+    "swiftmodule": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/LocationServicePropertyTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/LocationServicePropertyTests.swiftdeps",
+    "diagnostics": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/LocationServicePropertyTests.dia"
+  },
+  "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/PerformanceLedgerWatch Watch App/Tests/NavigationControllerPropertyTests.swift": {
+    "dependencies": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/NavigationControllerPropertyTests.d",
+    "object": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/NavigationControllerPropertyTests.swift.o",
+    "swiftmodule": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/NavigationControllerPropertyTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/NavigationControllerPropertyTests.swiftdeps",
+    "diagnostics": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/NavigationControllerPropertyTests.dia"
+  },
+  "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/PerformanceLedgerWatch Watch App/Tests/NavigationControllerTests.swift": {
+    "dependencies": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/NavigationControllerTests.d",
+    "object": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/NavigationControllerTests.swift.o",
+    "swiftmodule": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/NavigationControllerTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/NavigationControllerTests.swiftdeps",
+    "diagnostics": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/NavigationControllerTests.dia"
+  },
+  "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/PerformanceLedgerWatch Watch App/Tests/PermissionHandlingPropertyTests.swift": {
+    "dependencies": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/PermissionHandlingPropertyTests.d",
+    "object": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/PermissionHandlingPropertyTests.swift.o",
+    "swiftmodule": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/PermissionHandlingPropertyTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/PermissionHandlingPropertyTests.swiftdeps",
+    "diagnostics": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/PermissionHandlingPropertyTests.dia"
+  },
+  "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/PerformanceLedgerWatch Watch App/Tests/PermissionRequestViewModelTests.swift": {
+    "dependencies": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/PermissionRequestViewModelTests.d",
+    "object": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/PermissionRequestViewModelTests.swift.o",
+    "swiftmodule": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/PermissionRequestViewModelTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/PermissionRequestViewModelTests.swiftdeps",
+    "diagnostics": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/PermissionRequestViewModelTests.dia"
+  },
+  "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/PerformanceLedgerWatch Watch App/Tests/RecordingManagerPropertyTests.swift": {
+    "dependencies": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/RecordingManagerPropertyTests.d",
+    "object": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/RecordingManagerPropertyTests.swift.o",
+    "swiftmodule": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/RecordingManagerPropertyTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/RecordingManagerPropertyTests.swiftdeps",
+    "diagnostics": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/RecordingManagerPropertyTests.dia"
+  },
+  "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/PerformanceLedgerWatch Watch App/Tests/RecordingManagerTests.swift": {
+    "dependencies": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/RecordingManagerTests.d",
+    "object": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/RecordingManagerTests.swift.o",
+    "swiftmodule": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/RecordingManagerTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/RecordingManagerTests.swiftdeps",
+    "diagnostics": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/RecordingManagerTests.dia"
+  },
+  "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/PerformanceLedgerWatch Watch App/Tests/StorageManagerPropertyTests.swift": {
+    "dependencies": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/StorageManagerPropertyTests.d",
+    "object": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/StorageManagerPropertyTests.swift.o",
+    "swiftmodule": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/StorageManagerPropertyTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/StorageManagerPropertyTests.swiftdeps",
+    "diagnostics": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/StorageManagerPropertyTests.dia"
+  },
+  "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/PerformanceLedgerWatch Watch App/Tests/StorageManagerTests.swift": {
+    "dependencies": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/StorageManagerTests.d",
+    "object": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/StorageManagerTests.swift.o",
+    "swiftmodule": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/StorageManagerTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/StorageManagerTests.swiftdeps",
+    "diagnostics": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/StepByStepDatingTests.build/StorageManagerTests.dia"
+  }
+}

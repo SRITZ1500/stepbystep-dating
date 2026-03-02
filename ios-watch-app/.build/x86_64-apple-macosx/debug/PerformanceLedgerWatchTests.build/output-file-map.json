@@ -1,0 +1,19 @@
+{
+  "": {
+    "swift-dependencies": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/PerformanceLedgerWatchTests.build/master.swiftdeps"
+  },
+  "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/PerformanceLedgerWatch Watch App/Tests/AudioCaptureServiceTests.swift": {
+    "dependencies": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/PerformanceLedgerWatchTests.build/AudioCaptureServiceTests.d",
+    "object": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/PerformanceLedgerWatchTests.build/AudioCaptureServiceTests.swift.o",
+    "swiftmodule": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/PerformanceLedgerWatchTests.build/AudioCaptureServiceTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/PerformanceLedgerWatchTests.build/AudioCaptureServiceTests.swiftdeps",
+    "diagnostics": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/PerformanceLedgerWatchTests.build/AudioCaptureServiceTests.dia"
+  },
+  "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/PerformanceLedgerWatch Watch App/Tests/BiometricSnapshotTests.swift": {
+    "dependencies": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/PerformanceLedgerWatchTests.build/BiometricSnapshotTests.d",
+    "object": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/PerformanceLedgerWatchTests.build/BiometricSnapshotTests.swift.o",
+    "swiftmodule": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/PerformanceLedgerWatchTests.build/BiometricSnapshotTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/PerformanceLedgerWatchTests.build/BiometricSnapshotTests.swiftdeps",
+    "diagnostics": "/Users/fishkaa/STEPBYSTEP3/ios-watch-app/.build/x86_64-apple-macosx/debug/PerformanceLedgerWatchTests.build/BiometricSnapshotTests.dia"
+  }
+}
